@@ -2,7 +2,7 @@
 
 A top-down stealth game prototype in Python and pygame. Guards patrol the map,
 each with a 90° vision cone that walls block. If a guard sees you, it chases
-you; break line of sight and it goes back to patrolling.
+you for ten seconds before going back to its patrol.
 
 The point of the project is the guard AI: field-of-view checks, line-of-sight
 against walls and a patrol/pursuit state machine, in under 200 lines.
